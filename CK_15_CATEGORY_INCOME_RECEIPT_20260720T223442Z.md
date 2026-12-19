@@ -1,14 +1,20 @@
-# CrossingKey 15-Category Income Receipt
+# Public Deployment Evidence: Category Income Release
 
-- Installed: 20260720T223442Z
-- Website: /home/founder/Downloads/www.crossingkeyintelligence.com/crossingkey-elite-webgl
-- Rollback archive: /home/founder/CrossingKey/00_PRIVATE_BACKUPS/site_backups/category_income_20260720T223442Z.tar.gz
-- Cloudflare Pages project: crossingkey-intelligence
-- Locked categories: 15
-- Paid offers: 45
-- Old alias layer: removed
-- Homepage/category cards: exact category matching only
-- Checkout: Cloudflare Pages Function + Stripe-hosted Checkout
-- Delivery: payment-verified packet
-- Payment mode: test-first
-- Live payments: locked by default
+This record summarizes a historical implementation milestone while excluding private workstation paths, backup locations, operator notes, and credentials.
+
+## Recorded implementation facts
+
+- Recorded installation timestamp: 2026-07-20 22:34:42 UTC
+- Cloudflare Pages project identifier: `crossingkey-intelligence`
+- Category set recorded: 15
+- Paid offer set recorded: 45
+- Category-card behavior: exact category matching
+- Checkout architecture recorded: Cloudflare Pages Function with Stripe-hosted Checkout
+- Delivery architecture recorded: payment-verified delivery packet
+- Payment posture recorded at the time: test-first; live payments locked by default
+
+## Evidence limitations
+
+This is a historical record, not a current production health check, payment-settlement receipt, revenue statement, or independent security attestation. Current behavior must be re-verified against the deployed service and provider records before being represented as live.
+
+Private workstation paths, rollback archive locations, environment values, and operator-session details are intentionally excluded from this public record.
