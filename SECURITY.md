@@ -1,25 +1,21 @@
 # Security Policy
 
-## Reporting a vulnerability
+## Reporting
 
-Do not publish credentials, exploit details, customer data, or sensitive operational information in a public issue. Use the private contact route published on the official CrossingKey website to request a secure reporting channel.
+Do not disclose suspected vulnerabilities, credentials, customer data, or sensitive operational details in public issues or pull requests. Use the private contact route published on https://crossingkeyintelligence.com to request a secure reporting channel.
 
-Include the affected component, revision, impact, and a minimal reproduction that does not expose third-party data. Do not test against systems you do not own or have explicit permission to assess.
+Include the affected component and revision, a concise impact description, and reproduction details that do not expose third-party data. Do not probe systems without explicit authorization.
 
 ## Public repository boundary
 
-Never commit:
-- API keys, access tokens, passwords, private keys, signing material, session cookies, or recovery codes.
-- Production environment files, secret values, database exports, customer records, or personal data.
-- Private hostnames, privileged access URLs, internal rollback archives, or operator runbooks.
-- Proprietary source, unreleased assets, or third-party material without permission.
+Never commit API keys, access tokens, passwords, private keys, signing material, session cookies, production environment files, database exports, customer data, private hostnames, privileged URLs, internal rollback archives, operator runbooks, or unapproved proprietary source.
 
-Use environment variables or the hosting provider's secret manager. Keep example files limited to placeholder names and non-sensitive values.
+Use environment variables or the hosting provider's secret manager for runtime credentials. Example files must contain placeholders only.
 
 ## Incident response
 
-If a credential may have been exposed, revoke or rotate it with its issuer immediately. Removing a value from the latest commit does not remove it from Git history, forks, caches, or clones. Review history cleanup separately after rotation.
+If a credential may have been exposed, revoke or rotate it with its issuer immediately. Removing it from the latest commit does not remove it from Git history, forks, caches, or clones. Assess history cleanup separately after rotation.
 
 ## Scope
 
-This policy covers this public repository. It does not grant permission to probe production services or other CrossingKey systems.
+This policy applies to this repository. It does not authorize testing production services or other CrossingKey systems.
